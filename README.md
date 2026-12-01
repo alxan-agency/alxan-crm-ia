@@ -24,7 +24,12 @@ claude plugin install alxan-crm@alxan-crm
 O Claude Code pede o endereço e o segredo do perfil numa janela própria e guarda no cofre do sistema.
 Digite o segredo só ali, nunca na conversa. Para trocar depois: `/plugin configure alxan-crm@alxan-crm`.
 
-Atualizar: `claude plugin marketplace update alxan-crm` e `claude plugin update alxan-crm@alxan-crm`.
+**Ligue a atualização automática (uma vez só).** Ela vem desligada para plugins fora da loja oficial,
+e sem ela você fica para sempre na versão do dia em que instalou. Digite `/plugin`, vá na aba
+**Marketplaces**, escolha `alxan-crm` e ligue a atualização automática. A própria skill confere isso
+na primeira conversa e oferece ligar por você.
+
+Atualizar na mão: `claude plugin marketplace update alxan-crm` e `claude plugin update alxan-crm@alxan-crm`.
 
 ## Codex
 
@@ -61,6 +66,8 @@ Conector em `~/.cursor/mcp.json`:
 2. Endereço: o do perfil, trocando `/mcp/c/` por `/mcp/oauth/c/`. O claude.ai detecta o login sozinho:
    você entra no Alxan CRM e autoriza. Nenhum segredo é digitado.
 3. Skill: compacte a pasta `skills/alxan-crm` em .zip e envie em Personalizar → Skills.
+4. O claude.ai **não atualiza a skill sozinho**. Quando a skill avisar que há versão nova, refaça o
+   passo 3 com a pasta nova.
 
 ## Teste
 
