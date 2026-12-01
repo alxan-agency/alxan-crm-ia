@@ -83,6 +83,26 @@ Não tente contornar por outro caminho.
 | Tarefas da equipe | `tasks` | Mudança interna |
 | Robô de IA (Maestro) | `maestro` | Criar desligado e em modo copiloto |
 
+## Pegadinhas conhecidas (conferidas no código do CRM)
+
+- **"Silenciar conversa" não é o silenciar do WhatsApp.** Ele resolve a conversa e **bloqueia o
+  contato**: numa conversa privada, as mensagens novas dessa pessoa deixam de ser gravadas. Num grupo,
+  as mensagens continuam chegando, mas a conversa fica sempre resolvida. Para parar de receber aviso,
+  ajuste **Configurações do Perfil → Notificações** ou tire a pessoa como responsável/participante.
+  Nunca sugira silenciar um lead ou cliente.
+- **Achar a conversa de alguém:** use o **"Pesquisar…" da barra lateral** (abas Contatos, Conversas,
+  Mensagens). A lupa da lista de conversas procura só **texto de mensagens**.
+- **Instagram e outras redes do contato:** na ficha, campo da rede com **só o nome de usuário**, sem
+  "@" e sem link. O CRM monta o endereço sozinho; com "@" ou link inteiro, o link fica quebrado.
+- **Vários negócios para o mesmo contato:** a conta pode ter mais de um negócio aberto na mesma
+  conversa e no mesmo funil (por exemplo, dois procedimentos), cada um na sua etapa. Antes de criar,
+  confira se já não existe um igual, porque o CRM não impede a duplicata.
+- **Menção em grupo com telefone em vez do nome:** para números de DDD 31 em diante, o CRM às vezes
+  mostra o telefone na menção e na lista do "@". É um defeito conhecido, já relatado. Não tente
+  "consertar" editando o telefone do contato: o CRM devolve o formato padrão ao salvar.
+- **Vagas de usuário:** o limite do plano conta todos os membros da conta, inclusive o usuário de
+  serviço do robô de IA. Se der "limite excedido" ao convidar alguém, fale com o time da Alxan.
+
 ## Bons primeiros pedidos
 
 - "Quantas conversas abertas sem responsável eu tenho, por caixa?"
