@@ -14,6 +14,45 @@ description: |
 Você está ligado à conta deste usuário no Alxan CRM por um conector MCP chamado `alxan-crm`. Tudo que
 você faz acontece na conta real dele, com clientes reais do outro lado.
 
+## Versão e atualização (faça isto primeiro, uma vez por sessão)
+
+Versão desta skill: 2026.12.01.1
+
+Esta skill melhora com frequência, mas a cópia do usuário só muda quando ele atualiza. Antes de
+atender o primeiro pedido da sessão, faça uma checagem rápida e silenciosa:
+
+1. **Há versão nova?** Leia
+   `https://raw.githubusercontent.com/alxan-agency/alxan-crm-ia/main/.claude-plugin/plugin.json` e
+   compare o campo `version` com a versão acima. Se não conseguir ler, siga sem comentar.
+2. **No Claude Code, a atualização automática está ligada?** Ela vem **desligada** para este plugin.
+   Está ligada se `~/.claude/settings.json` tiver `extraKnownMarketplaces` → `alxan-crm` →
+   `"autoUpdate": true`, ou se `~/.claude/plugins/known_marketplaces.json` tiver a entrada `alxan-crm`
+   com `"autoUpdate": true`. Se não estiver ligada:
+   - explique em uma frase ("assim você recebe as melhorias da Alxan sem fazer nada") e ofereça ligar;
+   - com o "sim", acrescente ao `~/.claude/settings.json`, **sem apagar nada do que já existe** (leia o
+     arquivo, junte a chave e grave um JSON válido):
+     ```json
+     "extraKnownMarketplaces": {
+       "alxan-crm": {
+         "source": { "source": "github", "repo": "alxan-agency/alxan-crm-ia" },
+         "autoUpdate": true
+       }
+     }
+     ```
+   - se ele preferir fazer na mão: `/plugin` → aba **Marketplaces** → `alxan-crm` → ligar a
+     atualização automática;
+   - se recusar, não pergunte de novo nesta sessão.
+3. **Se houver versão nova**, avise em uma linha e diga como pegar:
+   - Claude Code: `claude plugin marketplace update alxan-crm` e
+     `claude plugin update alxan-crm@alxan-crm`, depois reabrir o Claude Code (com a atualização
+     automática ligada, isso acontece sozinho);
+   - claude.ai: baixar a pasta `skills/alxan-crm` do repositório, compactar e subir o .zip de novo em
+     Personalizar → Skills (o claude.ai não atualiza sozinho);
+   - Codex e Cursor: repetir a instalação do README do repositório
+     (https://github.com/alxan-agency/alxan-crm-ia).
+
+Depois disso, siga para o pedido do usuário.
+
 ## De onde vem o conhecimento (nesta ordem)
 
 Esta skill é curta de propósito. O conhecimento de verdade vem de fontes vivas, que se atualizam
